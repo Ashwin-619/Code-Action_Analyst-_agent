@@ -1,0 +1,10 @@
+smolagents[litellm,e2b]
+fastapi
+uvicorn
+pandas
+numpy
+psycopg[binary]
+pydantic
+python-dotenv
+pytest
+httpx
